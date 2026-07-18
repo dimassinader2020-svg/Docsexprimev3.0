@@ -1,0 +1,6 @@
+{
+  "name": "Docsexprime.tn",
+  "description": "Plateforme d'éducation sexuelle et de santé pour les jeunes en Tunisie.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
